@@ -1,0 +1,24 @@
+{
+  "name": "skylerthomas-wp-sync",
+  "version": "1.0.0",
+  "description": "WordPress markdown sync tool for SkylerThomas.com",
+  "main": "wp-sync.js",
+  "scripts": {
+    "sync": "node wp-sync.js"
+  },
+  "keywords": [
+    "wordpress",
+    "markdown",
+    "sync"
+  ],
+  "author": "Skyler Thomas",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.12.2",
+    "dotenv": "^16.3.1",
+    "marked": "^9.1.6",
+    "wordpress": "^1.2.3",
+    "wpapi": "^1.2.2",
+    "xml2js": "^0.6.2"
+  }
+}

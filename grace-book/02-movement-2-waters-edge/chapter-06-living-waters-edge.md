@@ -69,7 +69,7 @@ He asks her for water. She's shocked—Jews don't speak to Samaritans, men don't
 
 But Jesus does. And He offers her "living water."
 
-She doesn't understand: "Sir, you have nothing to draw with and the well is deep. Where can you get this living water?" (John 4:11).
+She doesn't understand: "But sir, you don't have a rope or a bucket, and this well is very deep. Where would you get this living water?" (John 4:11 NLT).
 
 Jesus: "Everyone who drinks this water will be thirsty again, but whoever drinks the water I give them will never thirst. Indeed, the water I give them will become in them a spring of water welling up to eternal life" (John 4:13-14).
 

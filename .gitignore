@@ -1,0 +1,12 @@
+# Environment variables (contains sensitive credentials)
+.env
+
+# Node modules
+node_modules/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
