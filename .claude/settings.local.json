@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/ptm/onedrive/documents/github/**)",
+      "Read(//c/Users/ptm/OneDrive/Photos/**)",
+      "Bash(grep:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
